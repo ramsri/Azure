@@ -1,0 +1,23 @@
+# PowerShell editor and user-specific files
+*.user
+*.userprefs
+*.suo
+*.psd1.bak
+
+# Logs and transcripts
+*.log
+*.txt
+*.transcript
+
+# Local exports and reports
+*.csv
+*.json
+*.xml
+
+# Azure and tool caches
+.Azure/
+.vscode/
+
+# OS files
+Thumbs.db
+Desktop.ini
